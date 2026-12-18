@@ -1,0 +1,42 @@
+LibApp 1.0 · Проверка HTTP API и SQLite
+18 декабря 2026 года · Linux, CPython 3.12.16, SQLite 3.55.0
+
+Команда из каталога Prototype
+python -B -m unittest -v
+
+Каждый тест получает отдельную временную базу с исходным учебным набором.
+Обращения к приложению идут через HTTP на 127.0.0.1. Проверки схемы используют
+также прямые запросы SQL. Все девять тестов прошли.
+
+НФТ2. 20 потоков запускают запросы после общего барьера. В каждом запросе
+свободный в исходном наборе экземпляр B001, срок 14 дней и один из пяти
+существующих читателей. Проверены коды ответов, текст отказов и число открытых
+выдач B001 в журнале. Получен ровно один ответ 201 и 19 ответов 409.
+
+НФТ3. Первый дочерний процесс Python принимает 10 выдач и 10 возвратов B001.
+Тест ждёт штатного завершения процесса с кодом 0. Второй процесс открывает
+тот же файл базы. Из журнала по номерам извлекаются все 10 записей.
+Значения всех полей, полученных при возврате, совпали с прочитанными.
+Номера процессов и время выполнения будут отличаться при повторном запуске.
+
+НФТ1. Замер p95 для 100 запросов по 10 000 экземплярам на целевом компьютере
+не проводился. Время выполнения unittest не характеризует скорость поиска.
+Проверка НФТ3 не моделирует аварийную остановку или повреждение носителя.
+
+Вывод контрольного запуска
+test_bad_input_and_deadline (test_libapp.LibraryTests.test_bad_input_and_deadline) ... ok
+test_nft2_concurrent_issue (test_libapp.LibraryTests.test_nft2_concurrent_issue) ... ok
+test_nft3_restart (test_libapp.LibraryTests.test_nft3_restart) ... ok
+test_reset (test_libapp.LibraryTests.test_reset) ... ok
+test_rollback_on_write_error (test_libapp.LibraryTests.test_rollback_on_write_error) ... ok
+test_schema_constraints (test_libapp.LibraryTests.test_schema_constraints) ... ok
+test_uc1_uc2 (test_libapp.LibraryTests.test_uc1_uc2) ... ok
+test_uc3 (test_libapp.LibraryTests.test_uc3) ... ok
+test_uc4_uc5 (test_libapp.LibraryTests.test_uc4_uc5) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.393s
+
+OK
+НФТ2 · 20 запросов к одному экземпляру, 1 успех, 19 отказов HTTP 409, 1 открытая запись.
+НФТ3 · процессы Python 64 и 86. Из SQLite прочитаны все 10 возвратов, потеряно 0.
