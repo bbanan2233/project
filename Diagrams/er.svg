@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1580" height="876" viewBox="0 0 1580 876"><title>Модель данных К3. LibApp</title>
+<defs><marker id="arrow" markerWidth="6" markerHeight="6" refX="5.6" refY="3" orient="auto-start-reverse"><path d="M0,0 L6,3 L0,6 Z" fill="#304E68"/></marker></defs>
+<rect x="0" y="0" width="1580" height="876" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="14" y="12" width="107" height="52" rx="9" fill="#006E65" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<text x="67" y="48" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="27" fill="#FFFFFF" font-weight="700">ER</text>
+<text x="148" y="50" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="38" fill="#122E3D" font-weight="700">Модель данных К3</text>
+<text x="1560" y="48" text-anchor="end" font-family="Liberation Sans, Arial, sans-serif" font-size="29" fill="#48687E" font-weight="700">LibApp</text>
+<polyline points="15,80 1565,80" fill="none" stroke="#A9C6CC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<rect x="36" y="178" width="368" height="230" rx="12" fill="#FFFFFF" stroke="#006E65" stroke-width="3" stroke-dasharray="none"/>
+<rect x="36" y="178" width="368" height="62" rx="10" fill="#006E65" stroke="#006E65" stroke-width="2" stroke-dasharray="none"/>
+<rect x="36" y="217" width="368" height="23" rx="0" fill="#006E65" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<text x="60" y="220" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="29" fill="#FFFFFF" font-weight="700">E1   Читатель</text>
+<text x="60" y="274" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="27" fill="#122E3D" font-weight="700">PK   Код читателя</text>
+<polyline points="38,290 402,290" fill="none" stroke="#CADDDC" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<text x="60" y="322" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="27" fill="#122E3D" font-weight="400">ФИО</text>
+<polyline points="38,338 402,338" fill="none" stroke="#CADDDC" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<text x="60" y="370" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="27" fill="#122E3D" font-weight="400">Группа</text>
+<rect x="606" y="152" width="385" height="278" rx="12" fill="#FFFFFF" stroke="#006E65" stroke-width="3" stroke-dasharray="none"/>
+<rect x="606" y="152" width="385" height="62" rx="10" fill="#006E65" stroke="#006E65" stroke-width="2" stroke-dasharray="none"/>
+<rect x="606" y="191" width="385" height="23" rx="0" fill="#006E65" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<text x="630" y="194" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="29" fill="#FFFFFF" font-weight="700">E3   Выдача</text>
+<text x="630" y="248" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="27" fill="#122E3D" font-weight="700">PK   Номер выдачи</text>
+<polyline points="608,264 989,264" fill="none" stroke="#CADDDC" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<text x="630" y="296" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="27" fill="#122E3D" font-weight="400">Дата выдачи</text>
+<polyline points="608,312 989,312" fill="none" stroke="#CADDDC" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<text x="630" y="344" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="27" fill="#122E3D" font-weight="400">Срок возврата</text>
+<polyline points="608,360 989,360" fill="none" stroke="#CADDDC" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<text x="630" y="392" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="27" fill="#122E3D" font-weight="400">Дата возврата (если есть)</text>
+<rect x="1182" y="128" width="368" height="326" rx="12" fill="#FFFFFF" stroke="#006E65" stroke-width="3" stroke-dasharray="none"/>
+<rect x="1182" y="128" width="368" height="62" rx="10" fill="#006E65" stroke="#006E65" stroke-width="2" stroke-dasharray="none"/>
+<rect x="1182" y="167" width="368" height="23" rx="0" fill="#006E65" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<text x="1206" y="170" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="29" fill="#FFFFFF" font-weight="700">E2   Экземпляр</text>
+<text x="1206" y="224" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="27" fill="#122E3D" font-weight="700">PK   Инвентарный код</text>
+<polyline points="1184,240 1548,240" fill="none" stroke="#CADDDC" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<text x="1206" y="272" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="27" fill="#122E3D" font-weight="400">Название</text>
+<polyline points="1184,288 1548,288" fill="none" stroke="#CADDDC" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<text x="1206" y="320" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="27" fill="#122E3D" font-weight="400">Автор</text>
+<polyline points="1184,336 1548,336" fill="none" stroke="#CADDDC" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<text x="1206" y="368" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="27" fill="#122E3D" font-weight="400">Год издания</text>
+<polyline points="1184,384 1548,384" fill="none" stroke="#CADDDC" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<text x="1206" y="416" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="27" fill="#122E3D" font-weight="400">УДК</text>
+<polyline points="406,301 604,301" fill="none" stroke="#304E68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<polyline points="420,282 420,320" fill="none" stroke="#304E68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<polyline points="432,282 432,320" fill="none" stroke="#304E68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<polyline points="604,282 572,301 604,320" fill="none" stroke="#304E68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<circle cx="553" cy="301" r="12" stroke="#304E68" stroke-width="3" fill="#FFFFFF"/>
+<text x="505.0" y="271" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="26" fill="#122E3D" font-weight="700">имеет  →</text>
+<polyline points="1180,301 993,301" fill="none" stroke="#304E68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<polyline points="1166,282 1166,320" fill="none" stroke="#304E68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<polyline points="1154,282 1154,320" fill="none" stroke="#304E68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<polyline points="993,282 1025,301 993,320" fill="none" stroke="#304E68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<circle cx="1044" cy="301" r="12" stroke="#304E68" stroke-width="3" fill="#FFFFFF"/>
+<text x="1086.5" y="271" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="26" fill="#122E3D" font-weight="700">←  учтён в</text>
+<text x="35" y="564" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="29" fill="#122E3D" font-weight="700">Что означают связи</text>
+<text x="35" y="618" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="26" fill="#122E3D" font-weight="400">Один читатель может взять несколько книг. Один экземпляр выдают многократно в разные даты.</text>
+<text x="35" y="667" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="26" fill="#122E3D" font-weight="400">У выдачи всегда один читатель и один экземпляр (П1). История сохраняется после возврата (П4).</text>
+<text x="35" y="734" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="28" fill="#006E65" font-weight="700">Без даты возврата у экземпляра может быть не более одной выдачи (П2).</text>
+<polyline points="10,788 1570,788" fill="none" stroke="#A9C6CC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<text x="33" y="842" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="23" fill="#122E3D" font-weight="700">PK   Первичный ключ</text>
+<polyline points="390,833 453,833" fill="none" stroke="#304E68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<polyline points="413,817 413,849" fill="none" stroke="#304E68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<polyline points="425,817 425,849" fill="none" stroke="#304E68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<text x="470" y="841" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="23" fill="#122E3D" font-weight="400">Ровно один</text>
+<polyline points="699,833 775,833" fill="none" stroke="#304E68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<polyline points="775,818 748,833 775,848" fill="none" stroke="#304E68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<circle cx="726" cy="833" r="10" stroke="#304E68" stroke-width="3" fill="#FFFFFF"/>
+<text x="793" y="841" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="23" fill="#122E3D" font-weight="400">Ноль или много</text>
+<text x="1060" y="841" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" font-size="23" fill="#122E3D" font-weight="400">→   Направление чтения</text>
+</svg>
